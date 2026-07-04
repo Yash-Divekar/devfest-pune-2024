@@ -1,0 +1,27 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@hexaflexa/timegrid-vue": "^1.10.0",
+    "@mdi/font": "^7.4.47",
+    "firebase": "^10.13.0",
+    "nuxt": "^3.19.2",
+    "nuxt-gtag": "^3.0.1",
+    "vue": "latest"
+  },
+  "devDependencies": {
+    "vite-plugin-vuetify": "^2.0.4",
+    "vuetify": "^3.7.0"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
